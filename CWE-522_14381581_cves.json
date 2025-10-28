@@ -1,0 +1,10 @@
+[
+    {
+        "id": "CVE-2023-6259",
+        "description": "Insufficiently Protected Credentials, : Improper Access Control vulnerability in Brivo ACS100, ACS300 allows Password Recovery Exploitation, Bypassing Physical Security.This issue affects ACS100, ACS300: from 5.2.4 before 6.2.4.3.\n\n",
+        "cvss_score": 7.1,
+        "cvss_severity": "HIGH",
+        "published": "2024-02-19T22:15:48.253",
+        "lastModified": "2025-04-01T15:36:17.780"
+    }
+]

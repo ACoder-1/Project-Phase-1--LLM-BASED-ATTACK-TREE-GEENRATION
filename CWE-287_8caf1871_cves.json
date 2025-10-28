@@ -1,0 +1,26 @@
+[
+    {
+        "id": "CVE-2002-2417",
+        "description": "acFTP 1.4 does not properly handle when an invalid password is provided by the user during authentication, which allows remote attackers to hide or misrepresent certain activity from log files and possibly gain privileges.",
+        "cvss_score": 10.0,
+        "cvss_severity": "HIGH",
+        "published": "2002-12-31T05:00:00.000",
+        "lastModified": "2025-04-03T01:03:51.193"
+    },
+    {
+        "id": "CVE-2004-1760",
+        "description": "The default installation of Cisco voice products, when running the IBM Director Agent on IBM servers before OS 2000.2.6, does not require authentication, which allows remote attackers to gain administrator privileges by connecting to TCP port 14247.",
+        "cvss_score": 10.0,
+        "cvss_severity": "HIGH",
+        "published": "2004-01-21T05:00:00.000",
+        "lastModified": "2025-04-03T01:03:51.193"
+    },
+    {
+        "id": "CVE-2004-2715",
+        "description": "edituser.php3 in PHPMyChat 0.14.5 allow remote attackers to bypass authentication and gain administrative privileges by setting the do_not_login parameter to false.",
+        "cvss_score": 7.5,
+        "cvss_severity": "HIGH",
+        "published": "2004-12-31T05:00:00.000",
+        "lastModified": "2025-04-03T01:03:51.193"
+    }
+]

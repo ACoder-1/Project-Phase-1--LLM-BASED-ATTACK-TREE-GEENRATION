@@ -1,0 +1,121 @@
+// Cybersecurity Attack Tree Generator Workflow
+digraph {
+	rankdir=TB size="12,16"
+	node [shape=box style=filled]
+	subgraph cluster_0 {
+		color=lightblue label="USER INPUT LAYER" style=filled
+		A1 [label="Attack Goal
+Definition"]
+		A2 [label="LLM Provider
+Selection"]
+		A3 [label="Configuration
+Parameters"]
+	}
+	subgraph cluster_1 {
+		color=lightyellow label="LLM INTEGRATION LAYER" style=filled
+		B1 [label="OpenAI
+GPT-4" fillcolor="#90EE90"]
+		B2 [label="Groq
+API" fillcolor="#90EE90"]
+		B3 [label="Ollama
+Local" fillcolor="#90EE90"]
+		B4 [label="Prompt Engineering
+Engine" fillcolor=orange]
+	}
+	subgraph cluster_2 {
+		color=lightgreen label="ATTACK TREE PROCESSING" style=filled
+		C1 [label="Attack Vector
+Generation"]
+		C2 [label="Tree Structure
+Builder"]
+		C3 [label="Node
+Classification"]
+	}
+	subgraph cluster_3 {
+		color=plum label="THREAT INTELLIGENCE ENRICHMENT" style=filled
+		D1 [label="CAPEC
+Manager" fillcolor="#DDA0DD"]
+		D2 [label="Fuzzy
+Matching" fillcolor="#DDA0DD"]
+		D3 [label="CVE
+Manager" fillcolor="#DDA0DD"]
+		D4 [label="Vulnerability
+Mapping" fillcolor="#DDA0DD"]
+		D5 [label="CAPEC
+Database" fillcolor="#8B7D8B" shape=cylinder]
+		D6 [label="CVE
+Database" fillcolor="#8B7D8B" shape=cylinder]
+	}
+	subgraph cluster_4 {
+		color=wheat label="RISK ANALYSIS ENGINE" style=filled
+		E1 [label="Difficulty
+Assessment"]
+		E2 [label="Prerequisites
+Evaluation"]
+		E3 [label="Impact
+Analysis"]
+		E4 [label="Detection
+Difficulty"]
+		E5 [label="Risk Score
+Calculation" fillcolor=orange]
+	}
+	subgraph cluster_5 {
+		color=mistyrose label="OUTPUT GENERATION" style=filled
+		F1 [label="Tree
+Visualization"]
+		F2 [label="Attack Tree
+Graph"]
+		F3 [label="Report
+Generator"]
+		F4 [label="Risk
+Dashboard"]
+	}
+	subgraph cluster_6 {
+		color=lightcyan label="STREAMLIT USER INTERFACE" style=filled
+		G1 [label="Configuration
+Panel"]
+		G2 [label="Results
+Display"]
+		G3 [label="Interactive
+Visualization"]
+		G4 [label="Export
+Options"]
+	}
+	A1 -> B4
+	A2 -> B1
+	A2 -> B2
+	A2 -> B3
+	A3 -> C1
+	B1 -> B4
+	B2 -> B4
+	B3 -> B4
+	B4 -> C1
+	C1 -> C2
+	C2 -> C3
+	C3 -> D1
+	D1 -> D2
+	D2 -> D5
+	D5 -> D1 [style=dashed]
+	D1 -> D3
+	D3 -> D4
+	D4 -> D6
+	D6 -> D3 [style=dashed]
+	D3 -> E1
+	D3 -> E2
+	D3 -> E3
+	D3 -> E4
+	E1 -> E5
+	E2 -> E5
+	E3 -> E5
+	E4 -> E5
+	E5 -> F1
+	E5 -> F3
+	E5 -> F4
+	F1 -> F2
+	F2 -> G2
+	F3 -> G2
+	F4 -> G2
+	G1 -> A1
+	G2 -> G3
+	G2 -> G4
+}

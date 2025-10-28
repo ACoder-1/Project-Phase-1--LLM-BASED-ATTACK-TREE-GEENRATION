@@ -1,0 +1,26 @@
+[
+    {
+        "id": "CVE-2017-6709",
+        "description": "A vulnerability in the AutoVNF tool for the Cisco Ultra Services Framework could allow an unauthenticated, remote attacker to access administrative credentials for Cisco Elastic Services Controller (ESC) and Cisco OpenStack deployments in an affected system. The vulnerability exists because the affected software logs administrative credentials in clear text for Cisco ESC and Cisco OpenStack deployment purposes. An attacker could exploit this vulnerability by accessing the AutoVNF URL for the location where the log files are stored and subsequently accessing the administrative credentials that are stored in clear text in those log files. This vulnerability affects all releases of the Cisco Ultra Services Framework prior to Releases 5.0.3 and 5.1. Cisco Bug IDs: CSCvc76659.",
+        "cvss_score": 9.8,
+        "cvss_severity": "CRITICAL",
+        "published": "2017-07-06T00:29:00.427",
+        "lastModified": "2025-04-20T01:37:25.860"
+    },
+    {
+        "id": "CVE-2018-15456",
+        "description": "A vulnerability in the Admin Portal of Cisco Identity Services Engine (ISE) could allow an authenticated, remote attacker to view saved passwords in plain text. The vulnerability is due to the incorrect inclusion of saved passwords when loading configuration pages in the Admin Portal. An attacker with read or write access to the Admin Portal could exploit this vulnerability by browsing to a page that contains sensitive data. An exploit could allow the attacker to recover passwords for unauthorized use and expose those accounts to further attack.",
+        "cvss_score": 4.3,
+        "cvss_severity": "MEDIUM",
+        "published": "2019-01-10T18:29:00.577",
+        "lastModified": "2024-11-21T03:50:50.640"
+    },
+    {
+        "id": "CVE-2022-20914",
+        "description": "A vulnerability in the External RESTful Services (ERS) API of Cisco Identity Services Engine (ISE) Software could allow an authenticated, remote attacker to obtain sensitive information. This vulnerability is due to excessive verbosity in a specific REST API output. An attacker could exploit this vulnerability by sending a crafted HTTP request to the affected device. A successful exploit could allow the attacker to obtain sensitive information, including administrative credentials for an external authentication server. Note: To successfully exploit this vulnerability, the attacker must have valid ERS administrative credentials.",
+        "cvss_score": 4.9,
+        "cvss_severity": "MEDIUM",
+        "published": "2022-08-10T09:15:08.760",
+        "lastModified": "2024-11-21T06:43:48.350"
+    }
+]

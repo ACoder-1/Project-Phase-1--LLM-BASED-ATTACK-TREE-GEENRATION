@@ -1,0 +1,26 @@
+[
+    {
+        "id": "CVE-2002-0999",
+        "description": "Multiple SQL injection vulnerabilities in CARE 2002 before beta 1.0.02 allow remote attackers to perform unauthorized database operations.",
+        "cvss_score": 7.5,
+        "cvss_severity": "HIGH",
+        "published": "2002-10-04T04:00:00.000",
+        "lastModified": "2025-04-03T01:03:51.193"
+    },
+    {
+        "id": "CVE-2002-2252",
+        "description": "SQL injection vulnerability in auth.inc.php in Thatware 0.5.0 and earlier allows remote attackers to execute arbitrary SQL commands via a base64-encoded user parameter.",
+        "cvss_score": 7.5,
+        "cvss_severity": "HIGH",
+        "published": "2002-12-31T05:00:00.000",
+        "lastModified": "2025-04-03T01:03:51.193"
+    },
+    {
+        "id": "CVE-2002-2277",
+        "description": "SQL injection vulnerability in mod_search/index.php in PortailPHP 0.99 allows remote attackers to execute arbitrary SQL commands via the (1) $rech, (2) $BD_Tab_docs, (3) $BD_Tab_file, (4) $BD_Tab_liens, (5) $BD_Tab_faq, or (6) $chemin variables.",
+        "cvss_score": 7.5,
+        "cvss_severity": "HIGH",
+        "published": "2002-12-31T05:00:00.000",
+        "lastModified": "2025-04-03T01:03:51.193"
+    }
+]
